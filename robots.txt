@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://kylesmcclain.github.io/techordia003/sitemap.xml
